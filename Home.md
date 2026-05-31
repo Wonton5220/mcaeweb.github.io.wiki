@@ -5,7 +5,7 @@
 
 ***
 
-This is MC.A.E. Web,a page of making Minecraft dynamic icon.
+This is MC.A.E. Web,a page of making Minecraft dynamic icons.
 * This page is basing by [http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1265346-mcmeta-animation-editor-updated-v0-91](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1265346-mcmeta-animation-editor-updated-v0-91).
 * This page using 3D icon to show the difference of original programm.
 * This page is DeepSeek-made.
